@@ -1,0 +1,356 @@
+// / const account = accounts.find(acc => acc.pin === 2222);
+// console.log(account);
+
+// let findaccount;
+// for (const account of accounts) {
+//   if (account.owner === 'Jessica Davis') {
+//     findaccount = account;
+//   }
+// }
+// console.log(findaccount);
+// console.log(accounts);
+
+// const checkDogs = function (dogsJulia, dogsKate) {
+//   const juliaCopy = dogsJulia.slice();
+//   juliaCopy.splice(0, 1);
+//   juliaCopy.splice(-2, 2);
+//   const dogs = [...juliaCopy, ...dogsKate];
+//   dogs.forEach(function (dog, i) {
+//     if (dog >= 3) {
+//       console.log(`dog number ${i + 1} is an adult, and is ${dog} years old`);
+//     } else {
+//       console.log(`dog number ${i + 1} is still a puppy`);
+//     }
+//   });
+// };
+// checkDogs([3, 5, 2, 12, 7], [4, 1, 15, 8, 3]);
+
+// const movements = [200, 450, -400, 3000, -650, -130, 70, 1300];
+// const eurToUsd = 1.1;
+
+// const movementsUSD = movements.map(mov => mov * eurToUsd);
+// console.log(movements);
+// console.log(movementsUSD);
+
+// for (const movement of movements) {
+//   if (movement > 0) {
+//     console.log(`you diposeted ${movement}`);
+//   } else {
+//     console.log(`you withdrew ${Math.abs(movement)}`);
+//   }
+// }
+// const movementdescreption = movements.map(movement =>
+//   movement > 0
+//     ? `you diposeted ${movement}`
+//     : `you withdrew ${Math.abs(movement)} `,
+// );
+// // const result = console.log(movementdescreption.join('\n'));
+
+// const eurToUsd = 1.1;
+// const movementsUSD = movements.map(mov => mov * eurToUsd);
+// console.log(movements);
+// console.log(movementsUSD);
+// const max = account1.movements.reduce(
+//   (acc, mov) => (acc > mov ? acc : mov),
+//   account1.movements[0],
+// );
+
+// console.log(max);
+
+// const calcAverageHumanAge = function (ages) {
+//   return ages
+//     .map(age => (age <= 2 ? 2 * age : 16 + age * 4))
+//     .filter(humanAge => humanAge >= 18)
+//     .reduce((acc, cur, i, arr) => acc + cur / arr.length, 0);
+// };
+
+// console.log(calcAverageHumanAge([5, 2, 4, 1, 15, 8, 3]));
+
+// const eurToUsd = 1.1;
+// const totalDepositsUSD = account1.movements
+//   .filter(mov => mov > 0)
+//   .map((mov, i, arr) => {
+//     // console.log(arr);
+//     return mov * eurToUsd;
+//   })
+//   .reduce((acc, mov) => acc + mov, 0);
+
+// console.log(totalDepositsUSD);
+
+// const movements = [200, 450, -400, 3000, -650, -130, 70, 1300];
+// const balance = movements.reduce((acc, cur) => acc + cur, 0);
+// console.log(balance);
+
+// let balance2 = 0;
+// for (const mov of movements) {
+//   balance2 += mov;
+// }
+// console.log(balance2);
+// const deposits = movements.filter(function (mov) {
+//   return mov > 0;
+// });
+// const withdrawals = movements.filter(mov => mov < 0);
+// console.log(deposits);
+// console.log(withdrawals);
+// // console.log([...deposits, ...withdrawals]);
+// console.log(movements);
+// for (const movement of movements) {
+//   if (movement > 0) {
+//     console.log(`you diposeted ${movement}`);
+//   } else {
+//     console.log(`you withdrew ${Math.abs(movement)}`);
+//   }
+// }
+// console.log('------------------------');
+// movements.forEach(function (movement) {
+//   if (movement > 0) {
+//     console.log(`you diposeted ${movement}`);
+//   } else {
+//     console.log(`you withdrew ${Math.abs(movement)}`);
+//   }
+// });
+/////////////////////////////////////////////////
+
+// let arr = ['a', 'b ', 'c', 'd', 'e'];
+// console.log(arr.slice(-2));
+// console.log(arr.slice(3));
+// console.log(arr.slice(4));
+// console.log(arr.slice(2, 5));
+// console.log(arr.slice(2));
+// console.log(arr.splice(2, 1));
+// console.log(arr);
+
+// const movements = [200, -100, 340, -300, -20, 50, -400, 460];
+// const lastWithdrawal = movements.findLast(mov => mov < 0);
+// // console.log(lastWithdrawal);const breeds = [
+//   {
+//     breed: 'German Shepherd',
+//     averageWeight: 32,
+//     activities: ['fetch', 'swimming'],
+//   },
+//   {
+//     breed: 'Dalmatian',
+//     averageWeight: 24,
+//     activities: ['running', 'fetch', 'agility'],
+//   },
+//   {
+//     breed: 'Labrador',
+//     averageWeight: 28,
+//     activities: ['swimming', 'fetch'],
+//   },
+//   {
+//     breed: 'Beagle',
+//     averageWeight: 12,
+//     activities: ['digging', 'fetch'],
+//   },
+//   {
+//     breed: 'Husky',
+//     averageWeight: 26,
+//     activities: ['running', 'agility', 'swimming'],
+//   },
+//   {
+//     breed: 'Bulldog',
+//     averageWeight: 36,
+//     activities: ['sleeping'],
+//   },
+//   {
+//     breed: 'Poodle',
+//     averageWeight: 18,
+//     activities: ['agility', 'fetch'],
+//   },
+// ];
+// const huskyWeight = breeds.find(breed => breed.breed === 'Husky').averageWeight;
+// console.log(huskyWeight);
+
+// const dogBothActivities = breeds.find(
+//   breed =>
+//     breed.activities.includes('running') && breed.activities.includes('fetch'),
+// ).breed;
+// console.log(dogBothActivities);
+
+// const allActivities = breeds.flatMap(breed => breed.activities);
+// const uniqueActivities = [...new Set(allActivities)];
+// // console.log(uniqueActivities);
+
+// const swimmingAdjacent = [
+//   ...new Set(
+//     breeds
+//       .filter(breed => breed.activities.includes('swimming'))
+//       .flatMap(breed => breed.activities)
+//       .filter(act => act !== 'swimming'),
+//   ),
+// ];
+// console.log(swimmingAdjacent);
+// console.log(breeds.every(breed => breed.averageWeight >= 10));
+// console.log(breeds.some(breed => breed.activities.length >= 3));
+
+// const weights = breeds
+//   .filter(breed => breed.activities.includes('fetch'))
+//   .map(breed => breed.averageWeight);
+
+// const heaviest = Math.max(...weights);
+// console.log(heaviest);
+
+// console.log(account1.movements);
+// const groupedMovements = Object.groupBy(account1.movements, movement =>
+//   movement > 0 ? 'deposit' : 'withdrawals',
+// );
+
+// console.log(groupedMovements);
+
+// const groupedByActivity = Object.groupBy(accounts, account => {
+//   const movementCount = account.movements.length;
+//   if (movementCount >= 8) return 'very active';
+//   if (movementCount >= 4) return 'active';
+//   if (movementCount >= 1) return 'moderate';
+//   return 'inactive';
+// });
+// console.log(groupedByActivity);
+// const x = new Array(7);
+
+// x.fill(1, 3, 5);
+// console.log(x);
+
+// const arr = [1, 2, 3, 4, 5, 6, 7];
+// arr.fill(23, 2, 6);
+// console.log(arr);
+
+// const z = Array.from({ length: 100 }, (_, i) =>
+//   Math.trunc(Math.random() * 100),
+// );
+// console.log(z);
+
+// labelBalance.addEventListener('click', function () {
+//   const movementsUI = Array.from(
+//     document.querySelectorAll('.movements__value'),
+//   );
+//   console.log(movementsUI.map(el => el.textContent));
+// });
+// const movementUI2 = [...document.querySelectorAll('.movements__value')];
+// console.log(movementUI2);
+
+// const p = document.querySelectorAll('.movements__value');
+// console.log(p);
+
+// console.log(movements);
+// const reversed = movements.slice().reverse();
+// console.log(reversed);
+// console.log(movements);
+
+// const bankDepositSum = accounts
+//   .flatMap(acc => acc.movements)
+//   .filter(mov => mov > 0)
+//   .reduce((sum, cur) => sum + cur, 0);
+// console.log(bankDepositSum);
+
+// const bankDeposits1000 = accounts
+//   .flatMap(acc => acc.movements)
+//   .filter(mov => mov >= 1000).length;
+// console.log(bankDeposits1000);
+
+// const { deposits: totalDeposits, withdrawals: totalWithdrawals } = accounts
+//   .flatMap(acc => acc.movements)
+//   .reduce(
+//     (sums, cur) => {
+//       cur > 0 ? (sums.deposits += cur) : (sums.withdrawals += cur);
+//       return sums;
+//     },
+//     { deposits: 0, withdrawals: 0 },
+//   );
+// console.log(totalDeposits, totalWithdrawals);
+
+// const dogs = [
+//   { weight: 22, curFood: 250, owners: ['Alice', 'Bob'] },
+//   { weight: 8, curFood: 200, owners: ['Matilda'] },
+//   { weight: 13, curFood: 275, owners: ['Sarah', 'John', 'Leo'] },
+//   { weight: 18, curFood: 244, owners: ['Joe'] },
+//   { weight: 32, curFood: 340, owners: ['Michael'] },
+// ];
+
+// //calculate recfood for each dog
+
+// dogs.forEach(dog => (dog.recFood = Math.trunc(dog.weight ** 0.75 * 28)));
+// // Determine whether Sarah's dog eats too much or too little
+
+// const sarahDog = dogs.find(dog => dog.owners.includes('Sarah'));
+// console.log(sarahDog);
+// console.log(
+//   sarahDog.curFood > sarahDog.recFood ? 'eating too much' : 'eating too little',
+// );
+
+// //extrct owners of the dogs that eats to much
+
+// const ownersTooMuch = dogs
+//   .filter(dog => dog.curFood > dog.recFood)
+//   .flatMap(dog => dog.owners);
+// console.log(ownersTooMuch);
+
+// //extrct owners of the dogs that eats to little
+
+// const ownersTooLittle = dogs
+//   .filter(dog => dog.curFood < dog.recFood)
+//   .flatMap(dog => dog.owners);
+// console.log(ownersTooLittle);
+
+// //convert array to string for too much owners
+
+// console.log(`${ownersTooMuch.join(' and ')}'s dogs eat too much`);
+// //convert array to string for too little owners
+
+// console.log(`${ownersTooLittle.join(' and ')}'s dogs eat too little`);
+
+// //see if there are dogs who eats the exact amount of food
+
+// console.log(dogs.some(dog => dog.curFood === dog.recFood));
+
+// //see if all the dogs eat okay amount of food
+// const checkEatingOkay = dog =>
+//   dog.curFood > dog.recFood * 0.9 && dog.curFood < dog.recFood * 1.1;
+// console.log(dogs.every(checkEatingOkay));
+
+// //printing the dogs that eat the okay amount of food
+
+// const dogsEatingOkay = dogs.filter(checkEatingOkay);
+// console.log(dogsEatingOkay);
+
+// //gouping dogs based on current to determined food ratio
+
+// const groupedDogs = dogs.reduce(
+//   (groups, dog) => {
+//     if (dog.curFood === dog.recFood) {
+//       groups.exact.push(dog);
+//     } else if (dog.curFood > dog.recFood) {
+//       groups['too-much'].push(dog);
+//     } else {
+//       groups['too-little'].push(dog);
+//     }
+
+//     return groups;
+//   },
+//   {
+//     exact: [],
+//     'too-much': [],
+//     'too-little': [],
+//   },
+// );
+// console.log(groupedDogs);
+
+// const dogsgrouped = Object.groupBy(dogs, dog => {
+//   if (dog.curFood > dog.recFood) {
+//     return 'to-much';
+//   } else if (dog.curFood < dog.recFood) {
+//     return 'to little';
+//   } else {
+//     return 'exact';
+//   }
+// });
+// console.log(dogsgrouped);
+
+// const dogsGroupedByOwners = Object.groupBy(
+//   dogs,
+//   dog => `${dog.owners.length}-owners`,
+// );
+// console.log(dogsGroupedByOwners);
+
+// const dogsSorted = dogs.toSorted((a, b) => a.recFood - b.recFood);
+// console.log(dogsSorted);
